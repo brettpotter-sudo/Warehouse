@@ -2,17 +2,19 @@
 
 
 
-**Feature ID:** 6  
+**Feature ID:** 6
 
-**Branch pattern:** `feature/N-short-name`  
+**Branch pattern:** `feature/6-customer-management`
 
-**Status:** Draft  
+**Status:** Draft
 
-**Created:** YYYY-MM-DD  
+**Created:** 2026-12-14
 
-**Input:** One sentence â€” what this feature is for (intent, not technology)  
+**Input:** Helps company keep track of customers.
 
-**Depends on:** [Feature X â€” â€¦](feature-X-â€¦.md)  
+**Depends on:** Feature 1 - User Authentication
+
+---  
 
 
 
@@ -22,35 +24,35 @@
 
 ## User Stories
 
+### US-6.1: Add a customer
 
+**As a** manager
 
-### US-N.1: Short title
+**I want to** add a new customer store with its number, name, address, phone, contact and terms
 
-**As a** <role>  
+**So that** orders can be taken and shipped to that store
 
-**I want to** <capability>  
+**Priority:** P1
 
-**So that** <benefit>
+### US-6.2: Update a customer
 
+**As a** manager
 
+**I want to** update information on about our customers
 
-**Priority:** P1  
+**So that** customer details are up to date
 
+**Priority:** P1
 
+### US-6.3: Deactivate a customer
 
-### US-N.2: Short title
+**As a** manager
 
-**As a** <role>  
+**I want to** define a specific customer as not active 
 
-**I want to** <capability>  
+**So that** new orders aren't made for them but their order history is still saved
 
-**So that** <benefit>
-
-
-
-**Priority:** P1  
-
-
+**Priority:** P2
 
 ---
 
@@ -58,51 +60,41 @@
 
 ## Requirements
 
-
-
 ### Functional Requirements
 
+- **FR-001**: System MUST give managers the ability to add, update, and deactivate customers.
 
+- **FR-002**: System MUST NOT allow there to be two customers with the same id.
 
-- **FR-001**: System MUST â€¦
-
-- **FR-002**: Users MUST be able to â€¦
-
-- **FR-003**: â€¦ MUST NOT â€¦
-
-
+- **FR-003**: System MUST NOT allow deactivated customers to make new orders.
 
 ---
-
 
 
 ## Key Entities
 
 
 
-- **Entity**: short description; relationships in plain language
+## Key Entities
 
-
+- **Customer**: a store that requests shipments from the warehouse
 
 ---
 
-
-
 ## Initial Data Model
 
-
-
-### `table_name` table
+### `customers` table
 
 | Field | Type | Rules |
-
 |-------|------|-------|
-
 | `id` | INTEGER PK | Auto-increment |
-
-| `â€¦` | â€¦ | â€¦ |
-
-
+| `number` | STRING | Unique |
+| `name` | STRING | |
+| `address` | STRING | |
+| `phone` | STRING | |
+| `contact Name` | STRING | |
+| `terms` | STRING | |
+| `active` | BOOLEAN | Default true; false = deactivated |
 
 ---
 
@@ -110,32 +102,41 @@
 
 ## Acceptance Criteria
 
+### US-6.1 - Add a customer
 
+#### Scenario: New customer gets added by manager
 
-### US-N.1 â€” Short title (same as the story)
+* **Given** the manager signs in
 
+* **When** the manager adds a new customer with their number, name and address and saves
 
+* **Then** the customer gets added to the system
 
-#### Scenario: Descriptive name (happy path)
+#### Scenario: Customer with existing number cannot be added by manager
 
-*   **Given** <starting state>
+* **Given** customer number already exists
 
-*   **When** <action>
+* **When** the manager tries to add another customer with that number
 
-*   **Then** <observable result>
+* **Then** the system does not add the customer and shows an error
 
+### US-6.2 - Update a customers information
 
+#### Scenario: Manager updates a customer's information
 
-### US-N.2 â€” Short title (same as the story)
+* **Given** a customer is selected
 
+* **When** the manager changes the information of the customer and saves
 
+* **Then** the newly changed information is saved
 
-#### Scenario: Descriptive name (happy path)
+### US-6.3 - Deactivate a customer
 
-*   **Given** â€¦
+#### Scenario: Customer gets deactivated by a manager
 
-*   **When** â€¦
+* **Given** an current customer is selected
 
-*   **Then** â€¦
+* **When** the customer is deactivated by the manager
 
+* **Then** the customer is no longer selectable for new orders
 
