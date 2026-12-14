@@ -1,98 +1,98 @@
-\# Feature: <Customer Management>
+﻿# Feature: Customer Management
 
 
 
-\*\*Feature ID:\*\* 6  
+**Feature ID:** 6  
 
-\*\*Branch pattern:\*\* `feature/N-short-name`  
+**Branch pattern:** `feature/N-short-name`  
 
-\*\*Status:\*\* Draft  
+**Status:** Draft  
 
-\*\*Created:\*\* YYYY-MM-DD  
+**Created:** YYYY-MM-DD  
 
-\*\*Input:\*\* One sentence — what this feature is for (intent, not technology)  
+**Input:** One sentence â€” what this feature is for (intent, not technology)  
 
-\*\*Depends on:\*\* \[Feature X — …](feature-X-….md)  
+**Depends on:** [Feature X â€” â€¦](feature-X-â€¦.md)  
 
 
 
-\---
+---
 
 
 
-\## User Stories
+## User Stories
 
 
 
-\### US-N.1: Short title
+### US-N.1: Short title
 
-\*\*As a\*\* <role>  
+**As a** <role>  
 
-\*\*I want to\*\* <capability>  
+**I want to** <capability>  
 
-\*\*So that\*\* <benefit>
+**So that** <benefit>
 
 
 
-\*\*Priority:\*\* P1  
+**Priority:** P1  
 
 
 
-\### US-N.2: Short title
+### US-N.2: Short title
 
-\*\*As a\*\* <role>  
+**As a** <role>  
 
-\*\*I want to\*\* <capability>  
+**I want to** <capability>  
 
-\*\*So that\*\* <benefit>
+**So that** <benefit>
 
 
 
-\*\*Priority:\*\* P1  
+**Priority:** P1  
 
 
 
-\---
+---
 
 
 
-\## Requirements
+## Requirements
 
 
 
-\### Functional Requirements
+### Functional Requirements
 
 
 
-\- \*\*FR-001\*\*: System MUST …
+- **FR-001**: System MUST â€¦
 
-\- \*\*FR-002\*\*: Users MUST be able to …
+- **FR-002**: Users MUST be able to â€¦
 
-\- \*\*FR-003\*\*: … MUST NOT …
+- **FR-003**: â€¦ MUST NOT â€¦
 
 
 
-\---
+---
 
 
 
-\## Key Entities
+## Key Entities
 
 
 
-\- \*\*Entity\*\*: short description; relationships in plain language
+- **Entity**: short description; relationships in plain language
 
 
 
-\---
+---
 
 
 
-\## Initial Data Model
+## Initial Data Model
 
 
 
-\### `table\_name` table
+### `table_name` table
 
 | Field | Type | Rules |
 
@@ -100,41 +100,42 @@
 
 | `id` | INTEGER PK | Auto-increment |
 
-| `…` | … | … |
+| `â€¦` | â€¦ | â€¦ |
 
 
 
-\---
+---
 
 
 
-\## Acceptance Criteria
+## Acceptance Criteria
 
 
 
-\### US-N.1 — Short title (same as the story)
+### US-N.1 â€” Short title (same as the story)
 
 
 
-\#### Scenario: Descriptive name (happy path)
+#### Scenario: Descriptive name (happy path)
 
-\*   \*\*Given\*\* <starting state>
+*   **Given** <starting state>
 
-\*   \*\*When\*\* <action>
+*   **When** <action>
 
-\*   \*\*Then\*\* <observable result>
-
-
-
-\### US-N.2 — Short title (same as the story)
+*   **Then** <observable result>
 
 
 
-\#### Scenario: Descriptive name (happy path)
+### US-N.2 â€” Short title (same as the story)
 
-\*   \*\*Given\*\* …
 
-\*   \*\*When\*\* …
 
-\*   \*\*Then\*\* …
+#### Scenario: Descriptive name (happy path)
+
+*   **Given** â€¦
+
+*   **When** â€¦
+
+*   **Then** â€¦
+
 
