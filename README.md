@@ -1,6 +1,6 @@
-# Speckit App
+# Warehouse System
 
-Spec-Driven Development (SDD) starter kit — **empty product shell**.
+Spec-Driven Development (SDD) starter kit — **Warehouse System**.
 
 Specifications define *what* to build (`features/`). Cursor rules define *how* (`.cursor/rules/`). Tests verify both.
 
