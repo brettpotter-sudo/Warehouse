@@ -17,11 +17,6 @@
 ---  
 
 
-
----
-
-
-
 ## User Stories
 
 ### US-6.1: Add a customer
@@ -38,7 +33,7 @@
 
 **As a** manager
 
-**I want to** update information on about our customers
+**I want to** update information about our customers
 
 **So that** customer details are up to date
 
@@ -64,14 +59,11 @@
 
 - **FR-001**: System MUST give managers the ability to add, update, and deactivate customers.
 
-- **FR-002**: System MUST NOT allow there to be two customers with the same id.
+- **FR-002**: System MUST NOT allow there to be two customers with the same number.
 
 - **FR-003**: System MUST NOT allow deactivated customers to make new orders.
 
 ---
-
-
-## Key Entities
 
 
 
@@ -92,7 +84,7 @@
 | `name` | STRING | |
 | `address` | STRING | |
 | `phone` | STRING | |
-| `contact Name` | STRING | |
+| `contactName` | STRING | |
 | `terms` | STRING | |
 | `active` | BOOLEAN | Default true; false = deactivated |
 
@@ -120,7 +112,7 @@
 
 * **Then** the system does not add the customer and shows an error
 
-### US-6.2 - Update a customers information
+### US-6.2 - Update a customers
 
 #### Scenario: Manager updates a customer's information
 
